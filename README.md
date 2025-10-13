@@ -10,8 +10,8 @@
 
 ### Requirements
 
-This project adapts from the [MaSIF](https://github.com/LPDI-EPFL/masif) framework to immunological context.
-Please find the required libraries and programs in its *Software prerequisites* section:)
+IMPRINT builds upon the [MaSIF](https://github.com/LPDI-EPFL/masif) framework and adapts it to immunological contexts.
+Please refer to the *Software prerequisites* section of MaSIF for detailed library and environment setup requirements.
 
 ---
 
@@ -39,18 +39,19 @@ Custom pMHC structure datasets can be provided as `.pdb` files, either directly 
 ### *Immunological Fingerprints*
 
 #### pMHC Surface Featurization
+
 Four main steps are involved: 
-- The pMHC surface is triangulated into a discrete mesh; 
-- Around each mesh vertex, a radial patch is extracted with geodesic radius *r = 12 Å*.
-- Within each patch, two geometric and three physicochemical features are computed and interpolated onto surface points.
-- Geodesic polar coordinates are mapped to represent the relative spatial positions of features within the patch. 
+1. The pMHC surface is triangulated into a discrete mesh.
+2. Around each mesh vertex, a radial patch is extracted with geodesic radius *r = 12 Å*.
+3. Within each patch, two geometric and three physicochemical features are computed and interpolated onto surface points.
+4. Geodesic polar coordinates are mapped to represent the relative spatial positions of features within the patch. 
 ```
 # cd ./source
 bash ./data_preparation_pmhc/pmhc_batch_prepare.sh
 ```
 
 #### Definition of Interface Regions
-Interface patches are defined by a distance cutoff (typically *4 Å**) from any peptide atom, representing the **peptide-centric** recognition interface.
+Interface patches are defined by a distance cutoff (typically *4 Å*) from any peptide atom, representing the **peptide-centric** recognition interface.
 
 ---
 
@@ -98,7 +99,8 @@ bash ./trace_peptide/batch_tracepep-b27-rigid_40-7_pepcut4.sh
 ---
 
 ### Contact
-If you have any questions or requests, please contact us at: shangchun@zju.edu.cn.
+
+If you have any questions or requests, please contact us at: shangchun@zju.edu.cn:)
 
 
 
