@@ -1,0 +1,6 @@
+pdb.id	complex.species	chain.component	chain.supertype	chain.type	chain.id	allele.info	seq.length
+1ao7.pdb	Human	TCR	TRAB	TRA	D	TRAV12-2*01:TRAJ24*01	110
+1ao7.pdb	Human	TCR	TRAB	TRB	E	TRBV6-5*01:TRBJ2-7*01	113
+1ao7.pdb	Human	PEPTIDE	PEPTIDE	PEPTIDE	C	LLFGYPVYV	9
+1ao7.pdb	Human	MHC	MHCI	MHCa	A	HLA-A2	274
+1ao7.pdb	Human	MHC	MHCI	MHCb	B	B2M	99
